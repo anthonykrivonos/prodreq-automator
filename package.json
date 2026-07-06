@@ -11,12 +11,12 @@
   "author": "Anthony Krivonos",
   "license": "ISC",
   "dependencies": {
-    "jquery": "^3.2.1",
-    "jsdom": "^11.3.0",
+    "jquery": "^3.5.0",
+    "jsdom": "^29.1.1",
     "sizzle": "^2.3.3",
-    "webdriverio": "^4.8.0"
+    "webdriverio": "^9.29.1"
   },
   "devDependencies": {
-    "wdio-mocha-framework": "^0.5.11"
+    "wdio-mocha-framework": "^0.5.13"
   }
 }
